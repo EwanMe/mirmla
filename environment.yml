@@ -24,3 +24,4 @@ dependencies:
   - tqdm=4.70.1
   - pip:
       - demucs==4.1.0
+      - stepmix==3.0.0
